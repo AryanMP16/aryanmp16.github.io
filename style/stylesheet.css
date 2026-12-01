@@ -1,3 +1,20 @@
-h1 {
-    color:aquamarine;
+@font-face {
+    font-family: "Computer Modern Serif";
+    src: url("fonts/cmunrm.woff2") format("woff2");
 }
+
+body {
+    background-image: url('../assets/bg.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+.footnote {
+    position: fixed;
+    left: 3%;
+    bottom: 3%;
+    color:rgb(37, 37, 37);
+    font-size: 8pt;
+}
+
