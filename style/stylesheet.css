@@ -17,12 +17,6 @@ body {
     background-size: 100% 100%;
 }
 
-.centre {
-    display: flex;
-    justify-content: center;
-    align-content: center;
-}
-
 .footnote {
     position: fixed;
     left: 3%;
@@ -35,7 +29,7 @@ body {
     border: none;
     padding: 0;
     background: transparent;
-    position: fixed;
+    
     transition: opacity 0.2s ease-in-out;
 }
 
