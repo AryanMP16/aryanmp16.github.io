@@ -3,6 +3,11 @@
     src: url("fonts/cmunrm.woff2") format("woff2");
 }
 
+.manualfont {
+    font-family: "Computer Modern Serif";
+    src: url("fonts/cmunrm.woff2") format("woff2");
+}
+
 body {
     background-image: url('../assets/bg.jpg');
     background-color: #5a5a5a;
@@ -10,6 +15,12 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 100% 100%;
+}
+
+.centre {
+    display: flex;
+    justify-content: center;
+    align-content: center;
 }
 
 .footnote {
@@ -20,3 +31,14 @@ body {
     font-size: 8pt;
 }
 
+.menu {
+    border: none;
+    padding: 0;
+    background: transparent;
+    position: fixed;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.menu:hover {
+    opacity: 60%;
+}
