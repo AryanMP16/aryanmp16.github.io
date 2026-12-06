@@ -50,7 +50,7 @@ body {
     aspect-ratio: 63/52;
     max-width: 630px;
     max-height: 520px;
-    width: 20%;
+    width: 15%;
     height: auto;
     background-color: #000000;
     box-sizing: border-box;
@@ -58,7 +58,7 @@ body {
 
 .subject-row {
     display: grid;
-    grid-template-columns: repeat(4, 20%);
+    grid-template-columns: repeat(4, 15%);
     justify-content: space-between;
 }
 
