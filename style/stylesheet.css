@@ -14,11 +14,12 @@ html {
 
 body {
     background-image: url('../assets/bg.jpg');
-    background-color: #5a5a5a;
+    background-color: #2c2c2c;
     background-blend-mode: multiply;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    background-size: 100% 100%;
+    background-size: cover;
+    background-position: center;
     overflow-x: hidden;
 }
 
@@ -40,4 +41,32 @@ body {
 
 .menu:hover {
     opacity: 60%;
+}
+
+.subject {
+    border: 2px solid #525252;
+    padding: 20px;
+    border-radius: 20%;
+    aspect-ratio: 63/52;
+    max-width: 630px;
+    max-height: 520px;
+    width: 20%;
+    height: auto;
+    background-color: #000000;
+    box-sizing: border-box;
+}
+
+.subject-row {
+    display: grid;
+    grid-template-columns: repeat(4, 20%);
+    justify-content: space-between;
+}
+
+.subject-row .subject {
+    width: 100%;
+}
+
+.subject-row h4 {
+    text-align: center;
+    margin: 0;
 }
