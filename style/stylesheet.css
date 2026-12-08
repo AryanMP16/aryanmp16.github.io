@@ -13,8 +13,8 @@ html {
 }
 
 body {
-    background-image: url('../assets/bg.jpg');
-    background-color: #2c2c2c;
+    background-image: url('../assets/bg.png');
+    background-color: #747474;
     background-blend-mode: multiply;
     background-repeat: no-repeat;
     background-attachment: fixed;
